@@ -1,7 +1,7 @@
 # A Little Light
 
 A two minute wordless animated short, built entirely from code. A lantern robot finds a fallen star.
-Download the zip to build it on your own, or grab the MP4!
+Download the zip to build it on your own, or grab the MP4! (In the 'Releases' section).
 
 ## Build
 
